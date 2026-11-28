@@ -65,6 +65,7 @@ programming and problem-solving skills.
 - PYTHON
 - .NET / ASP.NET Core
 - Web API
+- React
 - Angular
 - TypeScript
 - JavaScript
