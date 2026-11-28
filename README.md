@@ -4,7 +4,7 @@
 - 🎓 Recently completed **M.Sc. Computer Science**
 - 🌱 I'm continuously learning and improving my technical skills
 - 💡 I enjoy building real-world applications, and solving programming problems
-- 🚀 Interested in **.NET,PYTHON,Angular, MYSQL,SQL, and Web Development**
+- 🚀 Interested in **.NET,PYTHON, React, Angular, MYSQL,SQL, and Web Development**
 - 🤝 Open to learning, collaboration and new opPportunities
 
 ---
