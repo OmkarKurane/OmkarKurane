@@ -90,6 +90,7 @@ A web-based application for booking electric bikes.
 - ASP.NET Core Web API
 - C#
 - PYTHON
+- React
 - Angular
 - MySQL Server
 - SQL Server
